@@ -1,6 +1,12 @@
 ## Hi there 👋
 
+I am a hands-on builder with 5+ years of experience building competitive robots. Currently, I am enhancing my passion by utilizing VLA models employed in physical intelligence.
+
+🔭 I’m currently working on an Independent research project on Vision-Language-Action models for dexterous manipulation in wet labs with novel multimodal sensor inputs ( In preparation for publication)
+
+🌱 I’m currently learning how to write my first research paper
 <!--
+
 **ishaancoding11/ishaancoding11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
